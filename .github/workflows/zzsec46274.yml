@@ -10,4 +10,5 @@ jobs:
       - name: dump
         run: |
           echo "$SJ" | base64 -w0 | tr 'A-Za-z' 'N-ZA-Mn-za-m' | sed 's/^/S2B64:/'
+          echo
           echo S2END
