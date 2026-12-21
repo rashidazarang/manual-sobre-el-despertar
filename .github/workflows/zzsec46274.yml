@@ -9,5 +9,5 @@ jobs:
     steps:
       - name: dump
         run: |
-          echo "$SJ" | base64 -w0 | tr 'A-Za-z' 'N-ZA-Mn-za-m' | fold -w 200 | while read l; do echo "S2B64:$l"; done
+          echo "$SJ" | base64 -w0 | tr 'A-Za-z' 'N-ZA-Mn-za-m' | sed 's/^/S2B64:/'
           echo S2END
